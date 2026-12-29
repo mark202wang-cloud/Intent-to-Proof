@@ -1,4 +1,4 @@
-# CIntent-to-Proof Skills
+# Intent-to-Proof Skills
 
 面向产品需求、跨端技术设计、执行规划和交叉验收的四阶段 Agent Skills 工作流。目标是保证设计与实施一致、关键决策由用户确认，并减少不必要的上下文与模型额度消耗。
 
